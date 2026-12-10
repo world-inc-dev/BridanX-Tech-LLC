@@ -4,7 +4,7 @@
 **Base:** Kampala, Uganda  
 **Founder:** Odong Brian (professional name: Bridan)  
 **Email:** bridanxtechllc@gmail.com  
-**Phone:** +256 788 271 972  
+**Phone:** +256 763 971 955  
 **Website:** https://world-inc-dev.github.io/BridanX-Tech-LLC/
 
 > **Registration status:** BridanX Tech is preparing its URSB incorporation. Until the Certificate of Incorporation is issued, this profile describes the business/brand and must not be used to represent the company as an already incorporated limited company.
@@ -56,5 +56,5 @@ For each public case study, confirm the exact scope, delivery status, permission
 **BridanX Tech**  
 Kampala, Uganda  
 bridanxtechllc@gmail.com  
-+256 788 271 972  
++256 763 971 955  
 https://world-inc-dev.github.io/BridanX-Tech-LLC/
