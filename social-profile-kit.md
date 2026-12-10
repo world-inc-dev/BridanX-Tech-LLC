@@ -8,7 +8,7 @@ Use this consistent public identity across social platforms. Check username avai
 - Location: Kampala, Uganda
 - Website: https://world-inc-dev.github.io/BridanX-Tech-LLC/
 - Email: bridanxtechllc@gmail.com
-- Phone / WhatsApp: +256 788 271 972
+- Phone / WhatsApp: +256 763 971 955
 
 ## Short bio
 We build websites, web applications and practical digital solutions for businesses, schools and entrepreneurs. Kampala, Uganda. Let's build your digital future.
@@ -34,7 +34,7 @@ Let's build something useful.
 
 Website: https://world-inc-dev.github.io/BridanX-Tech-LLC/  
 Email: bridanxtechllc@gmail.com  
-WhatsApp: +256 788 271 972
+WhatsApp: +256 763 971 955
 
 ## Contact response template
 Thank you for contacting BridanX Tech. Please share your business name, the solution you need, your main goals and any deadline you have in mind. We will review the requirements and respond with the next steps.
