@@ -5,7 +5,7 @@
 **Founder:** Odong Brian (professional name: Bridan)  
 **Base:** Kampala, Uganda  
 **Public email:** bridanxtechllc@gmail.com  
-**Phone / WhatsApp:** +256 788 271 972  
+**Phone / WhatsApp:** +256 763 971 955  
 **Website:** https://world-inc-dev.github.io/BridanX-Tech-LLC/
 
 ## Brand positioning
@@ -40,7 +40,7 @@ Use gold for key actions, highlights and dividers. Keep body text highly readabl
 - Write the brand as BridanX Tech, not BridanX Tech LLC, until legal incorporation is complete.
 - Use the slogan exactly: We Build the Digital Future.
 - Use bridanxtechllc@gmail.com as the main public email.
-- Use +256 788 271 972 as the public phone / WhatsApp contact.
+- Use +256 763 971 955 as the public phone / WhatsApp contact.
 - Describe portfolio items accurately and obtain permission before using client names, logos, testimonials or screenshots as endorsements.
 
 ## Registration and legal accuracy
