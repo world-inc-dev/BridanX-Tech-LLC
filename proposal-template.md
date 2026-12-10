@@ -2,7 +2,7 @@
 
 **Prepared by:** BridanX Tech  
 **Founder:** Odong Brian (Bridan)  
-**Email:** worldbridan3@gmail.com  
+**Email:** bridanxtechllc@gmail.com  
 **Phone:** +256 788 271 972  
 **Website:** https://world-inc-dev.github.io/BridanX-Tech-LLC/
 
