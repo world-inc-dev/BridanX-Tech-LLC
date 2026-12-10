@@ -21,7 +21,7 @@ I would be happy to walk you through the website, hear your feedback and discuss
 Kind regards,  
 Odong Brian (Bridan)  
 BridanX Tech  
-+256 788 271 972  
++256 763 971 955  
 bridanxtechllc@gmail.com
 
 ## 2. General business introduction
@@ -41,7 +41,7 @@ Would you be available for a brief conversation?
 Kind regards,  
 Bridan  
 BridanX Tech  
-+256 788 271 972  
++256 763 971 955  
 bridanxtechllc@gmail.com
 
 ## 3. Proposal delivery message
@@ -57,5 +57,5 @@ Please review it and let me know if anything needs clarification. Work will begi
 Kind regards,  
 Bridan  
 BridanX Tech  
-+256 788 271 972  
++256 763 971 955  
 bridanxtechllc@gmail.com
