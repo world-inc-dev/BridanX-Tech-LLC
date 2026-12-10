@@ -3,7 +3,7 @@
 
 **Slogan:** We Build the Digital Future.  
 **Email:** bridanxtechllc@gmail.com  
-**Phone / WhatsApp:** +256 788 271 972  
+**Phone / WhatsApp:** +256 763 971 955  
 **Website:** https://world-inc-dev.github.io/BridanX-Tech-LLC/  
 **Location:** Kampala, Uganda
 
@@ -39,7 +39,7 @@ Only enter verified payment details. Never put PINs, passwords or one-time codes
 - Please quote the invoice number when paying.
 - Work covered: [Describe deliverables / milestone].
 - Support or maintenance: [State exact agreed period, or “not included”].
-- Questions: bridanxtechllc@gmail.com | +256 788 271 972
+- Questions: bridanxtechllc@gmail.com | +256 763 971 955
 
 **Prepared by:** Odong Brian (Bridan)  
 **Signature:** ____________________  
