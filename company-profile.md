@@ -3,7 +3,7 @@
 **Slogan:** We Build the Digital Future.  
 **Base:** Kampala, Uganda  
 **Founder:** Odong Brian (professional name: Bridan)  
-**Email:** worldbridan3@gmail.com  
+**Email:** bridanxtechllc@gmail.com  
 **Phone:** +256 788 271 972  
 **Website:** https://world-inc-dev.github.io/BridanX-Tech-LLC/
 
@@ -55,6 +55,6 @@ For each public case study, confirm the exact scope, delivery status, permission
 ## Contact
 **BridanX Tech**  
 Kampala, Uganda  
-worldbridan3@gmail.com  
+bridanxtechllc@gmail.com  
 +256 788 271 972  
 https://world-inc-dev.github.io/BridanX-Tech-LLC/
