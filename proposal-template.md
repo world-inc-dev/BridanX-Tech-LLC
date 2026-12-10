@@ -3,7 +3,7 @@
 **Prepared by:** BridanX Tech  
 **Founder:** Odong Brian (Bridan)  
 **Email:** bridanxtechllc@gmail.com  
-**Phone:** +256 788 271 972  
+**Phone:** +256 763 971 955  
 **Website:** https://world-inc-dev.github.io/BridanX-Tech-LLC/
 
 > Registration note: BridanX Tech is preparing its URSB incorporation. Use the accurate legal contracting party and its details in any signed agreement until incorporation is complete.
