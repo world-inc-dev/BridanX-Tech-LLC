@@ -2825,6 +2825,32 @@
     @media (max-width:600px) { .showcase-grid { grid-template-columns:1fr; } .showcase-card { padding:24px; } }
 
   
+    /* SELECTED PROJECT PORTFOLIO */
+    .portfolio-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:22px; }
+    .portfolio-card { min-width:0; overflow:hidden; border:1px solid var(--border); border-radius:var(--radius); background:linear-gradient(155deg,rgba(15,23,42,.96),rgba(7,17,37,.92)); transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease; }
+    .portfolio-card:hover { transform:translateY(-6px); border-color:rgba(244,208,111,.42); box-shadow:0 22px 55px rgba(0,0,0,.2); }
+    .portfolio-art { min-height:190px; padding:20px 22px; display:flex; flex-direction:column; justify-content:space-between; position:relative; overflow:hidden; isolation:isolate; background:radial-gradient(circle at 82% 20%,rgba(244,208,111,.25),transparent 35%),linear-gradient(135deg,#101f3c,#071126); }
+    .portfolio-art::after { content:""; position:absolute; width:190px; height:190px; right:-55px; bottom:-100px; border:1px solid rgba(244,208,111,.35); border-radius:50%; box-shadow:0 0 0 22px rgba(244,208,111,.04),0 0 0 45px rgba(244,208,111,.03); z-index:-1; }
+    .portfolio-art span { color:#f4d06f; font:800 10px/1.4 ui-monospace,monospace; letter-spacing:1.3px; }
+    .portfolio-art strong { color:#fff; font-size:29px; line-height:1.02; letter-spacing:-1px; }
+    .portfolio-art small { color:#cbd5e1; font-size:11px; }
+    .portfolio-school-alt { background:radial-gradient(circle at 15% 80%,rgba(103,232,249,.17),transparent 38%),linear-gradient(135deg,#122d3b,#071126); }
+    .portfolio-campus { background:radial-gradient(circle at 80% 25%,rgba(74,222,128,.18),transparent 38%),linear-gradient(135deg,#102d2a,#071126); }
+    .portfolio-platform { background:radial-gradient(circle at 80% 20%,rgba(167,139,250,.2),transparent 38%),linear-gradient(135deg,#211b45,#071126); }
+    .portfolio-cafe { background:radial-gradient(circle at 15% 75%,rgba(251,146,60,.2),transparent 38%),linear-gradient(135deg,#392519,#071126); }
+    .portfolio-salon { background:radial-gradient(circle at 80% 20%,rgba(244,114,182,.2),transparent 38%),linear-gradient(135deg,#3b1e36,#071126); }
+    .portfolio-body { padding:22px; }
+    .portfolio-category { color:#f4d06f; font-size:10px; font-weight:850; letter-spacing:1.1px; text-transform:uppercase; }
+    .portfolio-body h3 { font-size:19px; line-height:1.3; margin:8px 0 10px; }
+    .portfolio-body p { min-height:78px; color:var(--muted); font-size:13px; line-height:1.7; margin-bottom:17px; }
+    .portfolio-status { display:inline-flex; align-items:center; padding:5px 9px; border-radius:999px; border:1px solid rgba(148,163,184,.2); color:#cbd5e1; font-size:10px; font-weight:700; }
+    .portfolio-actions { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; }
+    .portfolio-actions a { color:#f4d06f; font-size:13px; font-weight:800; }
+    .portfolio-cta { display:flex; justify-content:center; align-items:center; flex-wrap:wrap; gap:18px; margin-top:34px; padding:25px; border:1px solid var(--border); border-radius:20px; background:rgba(244,208,111,.045); text-align:center; }
+    .portfolio-cta p { color:#e2e8f0; font-size:14px; }
+    @media (max-width:900px) { .portfolio-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+    @media (max-width:600px) { .portfolio-grid { grid-template-columns:1fr; } .portfolio-art { min-height:175px; } .portfolio-body p { min-height:0; } .portfolio-cta { padding:20px; } }
+
     /* SERVICE PACKAGES */
     .packages-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:22px; align-items:stretch; }
     .package-card { position:relative; display:flex; flex-direction:column; min-width:0; padding:28px; border:1px solid var(--border); border-radius:var(--radius); background:linear-gradient(155deg,rgba(15,23,42,.96),rgba(7,17,37,.92)); box-shadow:0 18px 55px rgba(0,0,0,.16); }
@@ -3311,6 +3337,7 @@ DigitalExperience() {
         <a href="#services">
           Services
         </a>
+<a href="#portfolio">Portfolio</a>
 <a href="#quote">Request a Quote</a>
 <a href="#about">About</a>
 <a href="#contact" class="nav-button">Contact</a>
@@ -3689,38 +3716,42 @@ DigitalExperience() {
   </div>
 </section>
 
-    <!-- PROJECT SHOWCASE: EXAMPLE SOLUTIONS, NOT CLAIMED CLIENT CASE STUDIES -->
-    <section id="showcase">
+    <!-- SELECTED PROJECTS: PROJECTS REPORTED AS COMPLETED BY BRIDANX TECH -->
+    <section id="portfolio">
       <div class="container">
         <div class="section-heading center reveal">
-          <div class="section-label">Ideas into useful products</div>
-          <h2>What could we build for your business?</h2>
-          <p>Every project starts with your goals. Explore a few examples, then tell us what your organisation needs.</p>
+          <div class="section-label">Selected work</div>
+          <h2>Projects built to make ideas useful.</h2>
+          <p>A selection of websites and digital products developed by BridanX Tech. Each project reflects a different organisation, audience and goal.</p>
         </div>
-        <div class="showcase-grid">
-          <article class="showcase-card reveal">
-            <span class="showcase-tag">For education</span>
-            <h3>A stronger school presence</h3>
-            <p>A professional digital home where families can discover your school and enquire about admissions.</p>
-            <ul><li>School profile and programmes</li><li>Admissions and enquiry pathways</li><li>News, events and contact details</li></ul>
-            <a href="https://wa.me/256763971955?text=Hello%20BridanX%20Tech%2C%20I%27d%20like%20to%20discuss%20a%20school%20website." target="_blank" rel="noopener noreferrer">Plan a school website →</a>
+        <div class="portfolio-grid">
+          <article class="portfolio-card reveal">
+            <div class="portfolio-art portfolio-school"><span>EDUCATION / 01</span><strong>Learning<br>starts here.</strong><small>School website concept preview</small></div>
+            <div class="portfolio-body"><span class="portfolio-category">Education</span><h3>Dashan International School</h3><p>School-focused digital presence designed to help families learn about the institution and find important information.</p><span class="portfolio-status">Project completed</span></div>
           </article>
-          <article class="showcase-card reveal">
-            <span class="showcase-tag">For retail</span>
-            <h3>A catalogue customers can use</h3>
-            <p>Present products clearly on mobile and make it simple for interested customers to ask questions.</p>
-            <ul><li>Product categories and galleries</li><li>Mobile-friendly browsing</li><li>WhatsApp enquiry links</li></ul>
-            <a href="https://wa.me/256763971955?text=Hello%20BridanX%20Tech%2C%20I%27d%20like%20to%20discuss%20an%20online%20catalogue%20for%20my%20shop." target="_blank" rel="noopener noreferrer">Plan an online catalogue →</a>
+          <article class="portfolio-card reveal">
+            <div class="portfolio-art portfolio-school-alt"><span>EDUCATION / 02</span><strong>Inspiring<br>excellence.</strong><small>School website concept preview</small></div>
+            <div class="portfolio-body"><span class="portfolio-category">Education</span><h3>Haddash Christian High School</h3><p>Digital presence for a learning institution, with an emphasis on communicating its identity and school information.</p><span class="portfolio-status">Project completed</span></div>
           </article>
-          <article class="showcase-card reveal">
-            <span class="showcase-tag">For growing teams</span>
-            <h3>A platform built around your workflow</h3>
-            <p>Bring the right information and processes together in a custom web application.</p>
-            <ul><li>User accounts and dashboards</li><li>Admin tools and data management</li><li>Integrations and automation options</li></ul>
-            <a href="https://wa.me/256763971955?text=Hello%20BridanX%20Tech%2C%20I%27d%20like%20to%20discuss%20a%20custom%20web%20platform." target="_blank" rel="noopener noreferrer">Discuss a custom platform →</a>
+          <article class="portfolio-card reveal">
+            <div class="portfolio-art portfolio-campus"><span>EDUCATION / 03</span><strong>School<br>portal.</strong><small>Portal interface preview</small></div>
+            <div class="portfolio-body"><span class="portfolio-category">Education / Portal</span><h3>Bukedea Comprehensive School</h3><p>School portal project focused on bringing useful school information and digital access into one place.</p><span class="portfolio-status">Project completed</span></div>
+          </article>
+          <article class="portfolio-card reveal">
+            <div class="portfolio-art portfolio-platform"><span>WEB PLATFORM / 04</span><strong>One platform.<br>Connected tools.</strong><small>Platform interface preview</small></div>
+            <div class="portfolio-body"><span class="portfolio-category">Web platform</span><h3>GenZBag</h3><p>A web platform project featuring user accounts, dashboards and task-management workflows.</p><span class="portfolio-status">Project completed</span></div>
+          </article>
+          <article class="portfolio-card reveal">
+            <div class="portfolio-art portfolio-cafe"><span>HOSPITALITY / 05</span><strong>Good moments<br>start here.</strong><small>Café website concept preview</small></div>
+            <div class="portfolio-body"><span class="portfolio-category">Hospitality</span><h3>Tzavta Café</h3><p>Digital presence for a café, designed to introduce the business and make it easier for visitors to explore its offering.</p><span class="portfolio-status">Project completed</span></div>
+          </article>
+          <article class="portfolio-card reveal">
+            <div class="portfolio-art portfolio-salon"><span>BEAUTY &amp; WELLNESS / 06</span><strong>Beauty in<br>every detail.</strong><small>Salon website preview</small></div>
+            <div class="portfolio-body"><span class="portfolio-category">Beauty &amp; wellness</span><h3>Plum &amp; Pearl Beauty Salon</h3><p>A salon website created to present the business online and give prospective customers a clear way to explore and enquire.</p><div class="portfolio-actions"><a href="https://world-inc-dev.github.io/plum-pearl-salon/" target="_blank" rel="noopener noreferrer">View website ↗</a><span class="portfolio-status">Website preview</span></div></div>
           </article>
         </div>
-        <p class="showcase-note">These are example project types. Scope, timeline and pricing are agreed after discussing your requirements.</p>
+        <p class="showcase-note">Project descriptions are summaries. Live links are shown only where a public website URL is available.</p>
+        <div class="portfolio-cta"><p>Have a project in mind? Let's create something useful for your organisation.</p><a class="btn btn-primary" href="https://wa.me/256763971955?text=Hello%20BridanX%20Tech%2C%20I%20viewed%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer">Discuss a project →</a></div>
       </div>
     </section>
 
