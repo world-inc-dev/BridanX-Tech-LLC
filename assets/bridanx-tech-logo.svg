@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 180" role="img" aria-labelledby="title desc">
+<title id="title">BridanX Tech</title><desc id="desc">Gold BX monogram and BridanX Tech wordmark.</desc>
+<defs><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7df91"/><stop offset=".5" stop-color="#d6a72d"/><stop offset="1" stop-color="#9b6a0a"/></linearGradient></defs>
+<rect x="8" y="8" width="150" height="150" rx="30" fill="#080a0e" stroke="#b8860b" stroke-width="3"/>
+<path d="M48 38h46c23 0 36 11 36 30 0 12-6 21-17 26 15 4 23 14 23 29 0 20-15 33-40 33H48V38zm31 25v22h15c8 0 13-4 13-11s-5-11-13-11H79zm0 47v21h18c9 0 14-4 14-11s-5-10-14-10H79z" fill="url(#gold)"/>
+<path d="M107 40l37 0-25 39 28 45h-37l-26-45z" fill="#fff"/>
+<text x="185" y="86" fill="#f8fafc" font-family="Arial,sans-serif" font-size="49" font-weight="700">Bridan<tspan fill="#d6a72d">X</tspan> Tech</text>
+<text x="188" y="122" fill="#d6a72d" font-family="Arial,sans-serif" font-size="17" letter-spacing="5">WE BUILD THE DIGITAL FUTURE</text>
+</svg>
