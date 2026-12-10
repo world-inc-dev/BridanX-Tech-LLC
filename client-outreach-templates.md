@@ -22,7 +22,7 @@ Kind regards,
 Odong Brian (Bridan)  
 BridanX Tech  
 +256 788 271 972  
-worldbridan3@gmail.com
+bridanxtechllc@gmail.com
 
 ## 2. General business introduction
 
@@ -42,7 +42,7 @@ Kind regards,
 Bridan  
 BridanX Tech  
 +256 788 271 972  
-worldbridan3@gmail.com
+bridanxtechllc@gmail.com
 
 ## 3. Proposal delivery message
 
@@ -58,4 +58,4 @@ Kind regards,
 Bridan  
 BridanX Tech  
 +256 788 271 972  
-worldbridan3@gmail.com
+bridanxtechllc@gmail.com
