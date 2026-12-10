@@ -2,7 +2,7 @@
 ## QUOTATION
 
 **Slogan:** We Build the Digital Future.  
-**Email:** worldbridan3@gmail.com  
+**Email:** bridanxtechllc@gmail.com  
 **Phone / WhatsApp:** +256 788 271 972  
 **Website:** https://world-inc-dev.github.io/BridanX-Tech-LLC/  
 **Location:** Kampala, Uganda
