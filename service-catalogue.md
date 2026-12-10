@@ -1,7 +1,7 @@
 # BridanX Tech — Services & Pricing Guide
 
 **Slogan:** We Build the Digital Future.  
-**Contact:** bridanxtechllc@gmail.com | +256 788 271 972
+**Contact:** bridanxtechllc@gmail.com | +256 763 971 955
 
 > This is a quotation-led service catalogue, not a fixed price list. Final prices are issued after discovery and a written scope. Do not promise hosting, domains, licences, third-party subscriptions, support periods or delivery dates unless they are explicitly included in the quote.
 
